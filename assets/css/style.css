@@ -7,6 +7,28 @@ DATA: 25/08/2025
 
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;800&display=swap');
 
+:root{
+    --black: #0B0B0F;
+    --white: #F0F0F0;
+    --grey-900: #28292E;
+    --grey-500: #828385;
+    --grey-100: #DFDFDF;
+
+    --dark: #111217;
+    --light: #E9E9E9;
+
+    --title-color: #F0F0F0;
+    --text-color: #9A9A9C;
+    --link-color: #9A9A9C;
+    --icon-color: #C7C8C9;
+    --border-color: #28292E;
+
+    --color-primary: #F0F0F0;
+    --bg-color-primary: #111217;
+    --bg-color-secondary: #28292E;
+
+}
+ 
 * {
     margin: 0;
     padding: 0;
@@ -20,21 +42,26 @@ DATA: 25/08/2025
 
 html {
     font-size: 16px;
-    color: black;
+    color: var(--black);
 }
 
 body {
-    background-color: lightblue;
+    background-color: var(--light);
 }
 
 h1 {
-    font-size: 1.8rem;
-    font-weight: 800;
+    font-size: 4rem;
+    font-weight: 100;
 }
 
 h2 {
+    font-size: 2rem;
+    font-weight: 100;
+}
+
+h3 {
     font-size: 1.5rem;
-    font-weight: 800;
+    font-weight: 300;
 }
 
 p {
@@ -55,5 +82,7 @@ button {
             ESTILO DO HEADER
 ******************************************/
 
-
+h1 {
+    color: var(--text-color);
+}
 
