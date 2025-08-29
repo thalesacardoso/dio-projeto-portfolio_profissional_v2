@@ -13,7 +13,7 @@ DATA: 25/08/2025
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
 
 
-:root{
+:root , :root[data-theme='dark'] {
     --black: #0B0B0F;
     --white: #F0F0F0;
     --grey-900: #28292E;
@@ -33,6 +33,27 @@ DATA: 25/08/2025
     --bg-color-primary: #111217;
     --bg-color-secondary: #28292E;
 
+}
+
+:root[data-theme='light'] {
+    --black: #0B0B0F;
+    --white: #F0F0F0;
+    --grey-900: #28292E;
+    --grey-500: #828385;
+    --grey-100: #DFDFDF;
+
+    --dark: #111217;
+    --light: #E9E9E9;
+
+    --title-color: #0B0B0F;
+    --text-color: #28292E;
+    --link-color: #28292E;
+    --icon-color: #56575A;
+    --border-color: #C7C8C9;
+
+    --color-primary: #08f; 
+    --bg-color-primary: #E9E9E9;
+    --bg-color-secondary: #C7C8C9;
 }
  
 * {
@@ -54,6 +75,8 @@ html {
 
 body {
     background-color: var(--bg-color-primary);
+    
+    transition: linear .5s;
 }
 
 h1 {
@@ -113,6 +136,8 @@ header {
 
 #header__toggleTheme {
     font-size: 2rem;
+    cursor: pointer;
+    transition: ease-in-out .5s;
 }
 
 /*****************************************

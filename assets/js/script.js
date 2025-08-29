@@ -1,0 +1,19 @@
+// Seleciona o icone do tema
+const toggleTheme = document.getElementById('header__toggleTheme')
+
+// Seleciona o documento HTML
+const rootHtml = document.documentElement
+
+function changeTheme(){
+   // Pega o valor do atributo data-theme
+   const currentTheme = rootHtml.getAttribute('data-theme')
+   
+   // Verifica se o valor do atributo é igual a dark, se for altera o valor para light dentro do atributo data-theme
+   currentTheme === 'dark' ? rootHtml.setAttribute('data-theme', 'light') : rootHtml.setAttribute('data-theme', 'dark')
+
+   // Altera o icone
+   toggleTheme.classList.toggle('bi-sun-fill')
+   toggleTheme.classList.toggle('bi-moon-stars-fill')
+}
+
+toggleTheme.addEventListener("click" , changeTheme);
