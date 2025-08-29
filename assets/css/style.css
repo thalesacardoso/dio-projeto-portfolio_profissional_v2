@@ -91,6 +91,10 @@ i {
     font-size: 2rem;
 }
 
+a:hover {
+    color: var(--color-primary);
+}
+
 /*****************************************
             ESTILO DO HEADER
 ******************************************/
@@ -164,6 +168,36 @@ nav.menu__desktop {
     font-weight: bold;
 }
 
+
+
+
+
+/*****************************************
+            ESTILO DO FOOTER
+******************************************/
+footer {
+    display: block;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 2rem;
+    border-top: 1px solid var(--border-color);
+}
+
+footer, a {
+    color: var(--text-color);
+}
+
+footer a:hover {
+    color: var(--color-primary);
+}
+
+
+
+
+
+/*****************************************
+            VERSÃO DESKTOP
+******************************************/
 @media (min-width: 768px) {
     header {
         display: grid;
@@ -191,6 +225,8 @@ nav.menu__desktop {
         display: flex;
         flex-wrap: nowrap;
     }
+
+    
 }
 
 
@@ -199,5 +235,4 @@ nav.menu__desktop {
         padding: 1rem 6rem;
     }
 
-    
 }
