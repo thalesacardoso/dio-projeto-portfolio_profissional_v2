@@ -92,6 +92,11 @@ h1 {
     font-weight: 200;
 }
 
+h1 strong {
+    font-weight: 600;
+    color: var(--title-color);
+}
+
 h2 {
     font-size: 1.75rem;
     line-height: 110%;
@@ -156,6 +161,7 @@ nav.menu__mobile {
     bottom: 0;
     border: 1px solid var(--border-color);
     width: 100%;
+    background-color: var(--bg-color-primary);
 }
 
 nav.menu__desktop {
@@ -247,6 +253,10 @@ main .btn {
     font-size: 1.25rem;
 }
 
+main .section1__video iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+}
 
 
 
@@ -262,6 +272,7 @@ footer {
     text-align: center;
     padding: 2rem 1rem;
     margin-top: 2rem;
+    margin-bottom: 5rem ;
     border-top: 1px solid var(--border-color);
 }
 
