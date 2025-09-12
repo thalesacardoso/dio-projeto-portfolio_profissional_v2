@@ -270,6 +270,7 @@ main .section1__video {
 main .section1__video iframe {
     max-width: 720px;
     aspect-ratio: 16/9;
+    margin-top: 4rem;
 }
 
 /***********************************************/
@@ -460,6 +461,10 @@ footer a:hover {
     .menu__desktop .menu {
         display: flex;
         flex-wrap: nowrap;
+    }
+
+    main .btn {
+        width: 320px;
     }
 
     main .main__section2 {
