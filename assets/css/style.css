@@ -85,11 +85,12 @@ body {
     transition: linear .5s;
 }
 
-h1, h2 , h3 {
-    font-family: 'Open Sans';
+h1, h2 , h3 , h4 {
+    font-family: 'League Spartan';
     color: var(--title-color);
     line-height: 100%;
     text-transform: uppercase;
+    font-weight: 300;
 }
 
 h1 {
@@ -114,9 +115,10 @@ h3 {
 }
 
 p {
-    font-size: 1.25rem;
+    font-size: 1rem;
     line-height: 120%;
     color: var(--text-color);
+    font-family: Inter;
 }
 
 img {
@@ -136,6 +138,23 @@ i {
 
 a:hover {
     color: var(--color-primary);
+}
+
+ul {
+    color: var(--text-color);
+}
+
+ul.list-v , ul.list-h {
+    display: flex;
+    gap: .2rem;
+}
+
+ul.list-v {
+    flex-direction: column;
+}
+
+ul.list-h {
+    flex-direction: row;
 }
 
 /*****************************************
@@ -379,8 +398,6 @@ h2.section3__title {
     font-size: 1rem;
 }
 
-
-
 .section3__buttons .btn-preview {
     width: 100%;
     max-width: 350px;
@@ -401,6 +418,209 @@ button.btn-viewProject {
 }
 
 
+/***********************************************/
+
+
+.section4__container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding: 4rem 1rem;
+}
+
+.about, .formation , 
+.experience , .courses {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/**** ABOUT *****************/
+
+.about__img {
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 1/1;
+    background-color: var(--bg-color-secondary);
+    border-radius: 50%;
+    align-self: center;
+    justify-self: center;
+}
+
+.about__title {
+    text-align: center;
+}
+
+.about__text {
+    text-align: justify;
+}
+
+.about__language {
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.about__language__icon {
+    font-size: 1.5rem;
+}
+
+.about__language__title {
+    color: var(--title-color);
+    font-size: 1rem;
+    display: flex;
+    gap: .75rem;
+    align-items: flex-end;
+}
+
+.about__language__text {
+    font-size: 1rem;
+    display: none;
+}
+
+.about__language__text span {
+    color: var(--title-color);
+}
+
+
+.section4__container button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background: transparent;
+    border-radius: 3.125rem;
+    padding: .875rem 1rem;
+    text-transform: uppercase;
+}
+
+.section4__buttons {
+    display: flex;
+    flex-direction: row;
+    gap: .25rem;
+    font-size: 1rem;
+}
+
+.section4__buttons .btn-connect {
+    width: 100%;
+    max-width: 350px;
+}
+
+.section4__buttons .btn-connect i {
+    font-size: 1rem;
+}
+
+.section4__buttons .btn-curriculum {
+    min-width: 150px;
+    border: none;
+}
+
+/**** FORMATION *****************/
+
+.formation p {
+    color: var(--title-color);
+}
+
+.formation span {
+    color: var(--text-color);
+}
+
+.formation__university {
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+}
+
+.formation__university i {
+    font-size: 1.5rem;
+}
+
+/**** EXPERIENCE *****************/
+
+.experience {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.experience ul li {
+    list-style: disc;
+    list-style-position: inside;
+}
+
+.experience__block {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.experience__block h4 {
+    font-weight: 500;
+}
+
+
+/**** COURSES *****************/
+
+.accordion {
+    display: flex;
+    flex-direction: column;
+}
+
+.accordion ul li {
+    list-style: disc;
+    list-style-position: inside;
+}
+
+.accordion__content {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+button.accordion__title {
+    width: 100%;
+    border-radius: 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+
+}
+
+.accordion__title h4 {
+    font-size: 1.5rem;
+    font-weight: 200;
+    text-transform: none;
+}
+
+.accordion__text {
+    display: none;
+    border: 1px solid var(--btn-border);
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+.accordion__text__title {
+    color: var(--title-color);
+    font-size: 1rem;
+}
+
+.accordion__text__description {
+    margin: 1rem 0;
+    font-size: 1rem;
+}
+
+.accordion__content.ative button {
+    background-color: var(--btn-color);
+}
+
+.accordion__content.ative button i {
+    color: var(--title-color);
+}
+
+.accordion__content.ative .accordion__text {
+    display: block;
+}
 
 
 
