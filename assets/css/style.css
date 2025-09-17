@@ -140,21 +140,19 @@ a:hover {
     color: var(--color-primary);
 }
 
-ul {
-    color: var(--text-color);
-}
-
 ul.list-v , ul.list-h {
     display: flex;
-    gap: .2rem;
+    color: var(--text-color);
 }
 
 ul.list-v {
     flex-direction: column;
+    gap: 0.3rem;
 }
 
 ul.list-h {
     flex-direction: row;
+    gap: 1rem;
 }
 
 /*****************************************
@@ -238,26 +236,16 @@ nav.menu__desktop {
             ESTILO DO MAIN
 ******************************************/
 
-main {
+.home , .skills, .project, .about {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
-}
-
-main .main__section1 {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
     padding: 4rem 1rem;
-}
-
-main section ul {
-    display: flex;
     gap: 1rem;
 }
 
-main section i {
-    font-size: 1.5rem;
+main {
+    display: flex;
+    flex-direction: column;
 }
 
 main .btn {
@@ -275,157 +263,126 @@ main .btn {
     text-transform: uppercase;
 }
 
-.btn span , .btn i {
+main .btn span , 
+main .btn i {
     color: var(--btn-color);
-    font-size: 1.25rem;
+    font-size: 1rem;
 }
 
-main .section1__video {
+.home__video {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-main .section1__video iframe {
+.home__video iframe {
     max-width: 720px;
     aspect-ratio: 16/9;
     margin-top: 4rem;
 }
 
-/***********************************************/
+/********** SKILLS ***********************************/
 
-main .main__section2 {
-    display: flex;
-    flex-direction: column;
+.skills {
     background-color: var(--grey-900);
-    padding: 4rem 1rem;
     gap: 2rem;
 }
 
-main .section2__title {
+.skills__title {
     font-weight: 200;
 }
 
-.section2__list {
-    display: flex;
+.skills__list {
     flex-flow: row wrap;
-    gap: 1rem;
 }
 
-.section2__item {
+.skills__item {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 5rem;
+    width: 4rem;
     aspect-ratio: 1/1;
     border: 1px solid var(--btn-border);
     border-radius: 50%;
-    
 }
 
-.section2__item img {
+.skills__item img {
     width: 2rem;
-    height: 2rem;
+    aspect-ratio: 1/1;
 }
 
 
-/***********************************************/
+/********** PROJECT ***********************************/
 
-.section3__container {
-    display: flex;
-    flex-direction: column;
+.project {
     gap: 4rem;
-    padding: 4rem 1rem;
 }
 
-.section3__container button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-
-    background: transparent;
-    border-radius: 3.125rem;
-    padding: .875rem 1rem;
-
-    text-transform: uppercase;
-}
-
-
-h2.section3__title {
+h2.project__title {
     text-align: center;
 }
 
-.section3__content {
+.project__content {
     display: flex;
     flex-direction: column;
     gap: 1.2rem;
     width: 100%;
 }
 
-.section3__image {
+.project__image {
     width: 100%;
     aspect-ratio: 16/9;
     background-color: var(--bg-color-secondary);
 }
 
-.section3__body {
+.project__body {
     display: flex;
     flex-direction: column;
     gap: 1.2rem;
 }
 
-.section3__content h3.section3__title {
+.project__content h3.project__title {
     font-weight: 200;
 }
 
-.section3__list-features {
+.project__list-features {
     display: flex;
     flex-direction: column;
     gap: .1rem;
 }
 
-.section3__list-features li {
+.project__list-features li {
     list-style: disc;
     list-style-position: inside;
     color: var(--text-color);
 }
 
-.section3__buttons {
+.project__buttons {
     display: flex;
     flex-direction: row;
     gap: 1rem;
-    font-size: 1rem;
 }
 
-.section3__buttons .btn-preview {
+.project__buttons .btn-preview {
     width: 100%;
     max-width: 350px;
 }
 
-.section3__buttons .btn-preview i {
-    font-size: 1rem;
-}
-
-.section3__buttons .btn-repository {
+.project__buttons .btn-repository {
     min-width: 150px;
     border: none;
 }
-
 
 button.btn-viewProject {
     width: 100%;
 }
 
 
-/***********************************************/
+/********** ABOUT ***********************************/
 
-
-.section4__container {
-    display: flex;
-    flex-direction: column;
+.about {
     gap: 4rem;
-    padding: 4rem 1rem;
+    background-color: red;
 }
 
 .about, .formation , 
@@ -434,8 +391,6 @@ button.btn-viewProject {
     flex-direction: column;
     gap: 1rem;
 }
-
-/**** ABOUT *****************/
 
 .about__img {
     width: 100%;
@@ -484,7 +439,7 @@ button.btn-viewProject {
 }
 
 
-.section4__container button {
+.about button {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -687,38 +642,31 @@ footer a:hover {
         width: 320px;
     }
 
-    main .main__section2 {
+    .skills {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
     }
 
-    main .section2__title {
+    .skills__title {
         width: 60%;
     }
 
-    main .section2__item {
-        width: 4rem;
-        height: 4rem;
-    }
-
-
-
-    .section3__container {
+    .project {
         justify-content: center;
         align-items: center;
     }
 
-    .section3__content {
+    .project__content {
         flex-direction: row;
         justify-content: center;
     }
 
-    .section3__image {
+    .project__image {
         width: 60%;
     }
 
-    .section3__body {
+    .project__body {
         width: 40%;
         display: flex;
         flex-direction: column;
@@ -738,9 +686,9 @@ footer a:hover {
         padding: 1rem 6rem;
     }
 
-    main .main__section1 ,
-    main .main__section2, 
-    .section3__container {
+    .home ,
+    .skills, 
+    .project {
         padding: 4rem 6rem;
     }
 

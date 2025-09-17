@@ -25,22 +25,22 @@ DATA: 25/08/2025
         <nav class="menu__desktop">
           <ul class="menu">
             <li class="menu__item">
-              <a class="menu__link active" href="#home">
+              <a class="menu__link" href="#home">
                 <span class="menu__text">Home</span>
               </a>
             </li>
             <li class="menu__item">
-              <a class="menu__link" href="#projetos">
+              <a class="menu__link" href="#project">
                 <span class="menu__text">Projetos</span>
               </a>
             </li>
             <li class="menu__item">
-              <a class="menu__link" href="#sobre">
+              <a class="menu__link" href="#about">
                 <span class="menu__text">Sobre</span>
               </a>
             </li>
             <li class="menu__item">
-              <a class="menu__link" href="#contato">
+              <a class="menu__link" href="#contact">
                 <span class="menu__text">Contato</span>
               </a>
             </li>
@@ -55,25 +55,25 @@ DATA: 25/08/2025
     <nav class="menu__mobile">
       <ul class="menu">
         <li class="menu__item">
-          <a class="menu__link active" href="#home">
+          <a class="menu__link" href="#home">
             <i class="menu__icon bi bi-house-door"></i>
             <span class="menu__text">Home</span>
           </a>
         </li>
         <li class="menu__item">
-          <a class="menu__link" href="#projetos">
+          <a class="menu__link" href="#project">
             <i class="menu__icon bi bi-window-stack"></i>
             <span class="menu__text">Projetos</span>
           </a>
         </li>
         <li class="menu__item">
-          <a class="menu__link" href="#sobre">
+          <a class="menu__link" href="#about">
             <i class="menu__icon bi bi-person"></i>
             <span class="menu__text">Sobre</span>
           </a>
         </li>
         <li class="menu__item">
-          <a class="menu__link" href="#contato">
+          <a class="menu__link" href="#contact">
             <i class="menu__icon bi bi-envelope"></i>
             <span class="menu__text">Contato</span>
           </a>
@@ -84,23 +84,23 @@ DATA: 25/08/2025
 
     <!---------- INÍCIO MAIN ---------->
     <main>
-      <section class="main__section1">
+      <section id="home" class="home">
         <h1><strong>Lorem ipsum dolor</strong>, sit amet consectetur adipisicing elit.</h1>
         <p>Esse tempore consequatur consectetur in maiores ullam voluptate corrupti corporis quo, qui nisi et dolorem animi sed repellat reiciendis totam illum tenetur!</p>
-        <ul class="section1__list">
-          <li class="section1__item">
-            <a href="https://github.com/thalesacardoso" class="section1__link" target="_blank">
-              <i class="section1__icon bi bi-github"></i>
+        <ul class="home__list list-h">
+          <li class="home__item">
+            <a href="https://github.com/thalesacardoso" class="home__link" target="_blank">
+              <i class="home__icon bi bi-github"></i>
             </a>
           </li>
-          <li class="section1__item">
-            <a href="https://www.linkedin.com/in/thalesacardoso/" class="section1__link" target="_blank">
-              <i class="section1__icon bi bi-linkedin"></i>
+          <li class="home__item">
+            <a href="https://www.linkedin.com/in/thalesacardoso/" class="home__link" target="_blank">
+              <i class="home__icon bi bi-linkedin"></i>
             </a>
           </li>
-          <li class="section1__item">
-            <a href="" class="section1__link" target="_blank">
-              <i class="section1__icon bi bi-instagram"></i>
+          <li class="home__item">
+            <a href="" class="home__link" target="_blank">
+              <i class="home__icon bi bi-instagram"></i>
             </a>
           </li>
         </ul>
@@ -108,160 +108,157 @@ DATA: 25/08/2025
           <span>Ver projetos</span>
           <i class="bi bi-arrow-down-right"></i>
         </button>
-        <div class="section1__video">
+        <div class="home__video">
           <iframe src="https://www.youtube.com/embed/E528HamOsxc?si=0uXiJwlwGKOfjC90" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </section>
 
 
-      <section class="main__section2">
-        <h2 class="section2__title">Conhecimento nas principais tecnologias do mercado</h2>
-        <ul class="section2__list">
-          <li class="section2__item">
+      <section class="skills">
+        <h2 class="skills__title">Conhecimento nas principais tecnologias do mercado</h2>
+        <ul class="skills__list list-h">
+          <li class="skills__item">
             <img src="./assets/images/technologies/Angular.svg" alt="Logo Angular">
           </li>
-          <li class="section2__item">
+          <li class="skills__item">
             <img src="./assets/images/technologies/Bootstrap.svg" alt="Logo Bootstrap">
           </li>
-          <li class="section2__item">
+          <li class="skills__item">
             <img src="./assets/images/technologies/SASS.svg" alt="Logo SASS">
           </li>
-          <li class="section2__item">
+          <li class="skills__item">
             <img src="./assets/images/technologies/TypeScript.svg" alt="Logo TypeScript">
           </li>
         </ul>
       </section>
 
       
-      <section class="section3__container">
-        <h2 class="section3__title">projetos</h2>
+      <section id="project" class="project">
+        <h2 class="project__title">projetos</h2>
 
-        <div class="section3__content">
-          <div class="section3__image">
+        <div class="project__content">
+          <div class="project__image">
             <img src="" alt="">
           </div>
-
-          <div class="section3__body">
-            <h3 class="section3__title">Titulo do projeto</h3>
-            <p class="section3__description">Descrição do projeto</p>
-            <ul class="section3__list-features">
-              <li class="section3__item">Listagem de favoritos;</li>
-              <li class="section3__item">Carrinho de compras;</li>
-              <li class="section3__item">Filtragem por preço e categoriaFiltragem por preço e categoriaFiltragem por preço e categoria;</li>
+          <div class="project__body">
+            <h3 class="project__title">Titulo do projeto</h3>
+            <p class="project__description">Descrição do projeto</p>
+            <ul class="project__list-features list-v">
+              <li class="project__item">Listagem de favoritos;</li>
+              <li class="project__item">Carrinho de compras;</li>
+              <li class="project__item">Filtragem por preço e categoriaFiltragem por preço e categoriaFiltragem por preço e categoria;</li>
             </ul>
-            <ul class="section3__list-tecnologies">
-              <li class="section3__item">
+            <ul class="project__list-tecnologies list-h">
+              <li class="project__item">
                 <img src="./assets/images/technologies/Angular.svg" alt="Logo Angular">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/Bootstrap.svg" alt="Logo Bootstrap">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/SASS.svg" alt="Logo SASS">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/TypeScript.svg" alt="Logo TypeScript">
               </li>
             </ul>
-            <div class="section3__buttons">
-              <button class="btn-preview">
+            <div class="project__buttons">
+              <button class="btn btn-preview">
                 <span>Prévia do projeto</span>
                 <i class="bi bi-arrow-up-right"></i>
               </button>
-              <button class="btn-repository">
+              <button class="btn btn-repository">
                 <span>Repositório</span>
               </button>
             </div>
           </div>
         </div>
 
-        <div class="section3__content row-reverse">
-          <div class="section3__image">
+        <div class="project__content row-reverse">
+          <div class="project__image">
             <img src="" alt="">
           </div>
-          
-          <div class="section3__body">
-            <h3 class="section3__title">Titulo do projeto</h3>
-            <p class="section3__description">Descrição do projeto</p>
-            <ul class="section3__list-features">
-              <li class="section3__item">Listagem de favoritos;</li>
-              <li class="section3__item">Carrinho de compras;</li>
-              <li class="section3__item">Filtragem por preço e categoria;</li>
+          <div class="project__body">
+            <h3 class="project__title">Titulo do projeto</h3>
+            <p class="project__description">Descrição do projeto</p>
+            <ul class="project__list-features list-v">
+              <li class="project__item">Listagem de favoritos;</li>
+              <li class="project__item">Carrinho de compras;</li>
+              <li class="project__item">Filtragem por preço e categoria;</li>
             </ul>
-            <ul class="section3__list-tecnologies">
-              <li class="section3__item">
+            <ul class="project__list-tecnologies list-h">
+              <li class="project__item">
                 <img src="./assets/images/technologies/Angular.svg" alt="Logo Angular">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/Bootstrap.svg" alt="Logo Bootstrap">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/SASS.svg" alt="Logo SASS">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/TypeScript.svg" alt="Logo TypeScript">
               </li>
             </ul>
-            <div class="section3__buttons">
-              <button class="btn-preview">
+            <div class="project__buttons">
+              <button class="btn btn-preview">
                 <span>Prévia do projeto</span>
                 <i class="bi bi-arrow-up-right"></i>
               </button>
-              <button class="btn-repository">
+              <button class="btn btn-repository">
                 <span>Repositório</span>
               </button>
             </div>
           </div>
         </div>
 
-        <div class="section3__content">
-          <div class="section3__image">
+        <div class="project__content">
+          <div class="project__image">
             <img src="" alt="">
           </div>
-          
-          <div class="section3__body">
-            <h3 class="section3__title">Titulo do projeto</h3>
-            <p class="section3__description">Descrição do projeto</p>
-            <ul class="section3__list-features">
-              <li class="section3__item">Listagem de favoritos;</li>
-              <li class="section3__item">Carrinho de compras;</li>
-              <li class="section3__item">Filtragem por preço e categoria;</li>
+          <div class="project__body">
+            <h3 class="project__title">Titulo do projeto</h3>
+            <p class="project__description">Descrição do projeto</p>
+            <ul class="project__list-features list-v">
+              <li class="project__item">Listagem de favoritos;</li>
+              <li class="project__item">Carrinho de compras;</li>
+              <li class="project__item">Filtragem por preço e categoria;</li>
             </ul>
-            <ul class="section3__list-tecnologies">
-              <li class="section3__item">
+            <ul class="project__list-tecnologies list-h">
+              <li class="project__item">
                 <img src="./assets/images/technologies/Angular.svg" alt="Logo Angular">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/Bootstrap.svg" alt="Logo Bootstrap">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/SASS.svg" alt="Logo SASS">
               </li>
-              <li class="section3__item">
+              <li class="project__item">
                 <img src="./assets/images/technologies/TypeScript.svg" alt="Logo TypeScript">
               </li>
             </ul>
-            <div class="section3__buttons">
-              <button class="btn-preview">
+            <div class="project__buttons">
+              <button class="btn btn-preview">
                 <span>Prévia do projeto</span>
                 <i class="bi bi-arrow-up-right"></i>
               </button>
-              <button class="btn-repository">
+              <button class="btn btn-repository">
                 <span>Repositório</span>
               </button>
             </div>
           </div>
         </div>
-
         <div>
-          <button class="btn-viewProject">
+          <button class="btn btn-viewProject">
             <span>VER TODOS OS PROJETOS</span>
             <i class="bi bi-arrow-up-right"></i>
           </button>
         </div>
       </section>
 
-      <section class="section4__container">
+
+      <section id="about" class="about">
         <div class="about__img">
           <img src="" alt="">
         </div>
