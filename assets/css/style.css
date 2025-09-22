@@ -236,7 +236,7 @@ nav.menu__desktop {
             ESTILO DO MAIN
 ******************************************/
 
-.home , .skills, .project, .about {
+.home , .skills, .project, .about, .contact {
     display: flex;
     flex-direction: column;
     padding: 4rem 1rem;
@@ -382,7 +382,7 @@ button.btn-viewProject {
 
 .about {
     gap: 4rem;
-    background-color: red;
+    background-color: #56575A;
 }
 
 .about, .formation , 
@@ -429,6 +429,10 @@ button.btn-viewProject {
     align-items: flex-end;
 }
 
+.about__language__title:hover {
+    cursor: pointer;
+}
+
 .about__language__text {
     font-size: 1rem;
     display: none;
@@ -436,6 +440,10 @@ button.btn-viewProject {
 
 .about__language__text span {
     color: var(--title-color);
+}
+
+.about__language__text.ative {
+    display: block;
 }
 
 
@@ -450,23 +458,23 @@ button.btn-viewProject {
     text-transform: uppercase;
 }
 
-.section4__buttons {
+.about__buttons {
     display: flex;
     flex-direction: row;
     gap: .25rem;
     font-size: 1rem;
 }
 
-.section4__buttons .btn-connect {
+.about__buttons .btn-connect {
     width: 100%;
     max-width: 350px;
 }
 
-.section4__buttons .btn-connect i {
+.about__buttons .btn-connect i {
     font-size: 1rem;
 }
 
-.section4__buttons .btn-curriculum {
+.about__buttons .btn-curriculum {
     min-width: 150px;
     border: none;
 }
@@ -578,9 +586,30 @@ button.accordion__title {
 }
 
 
+/**** CONTACT *****************/
 
+.contact {
+    text-align: center;
+}
+/* 
+.contact__title {
+    text-align: center;
+}
 
+.contact__text {
+    text-align: center;
+} */
 
+.contact__list {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contact__item a {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
 
 
 /*****************************************
@@ -675,6 +704,10 @@ footer a:hover {
 
     .row-reverse {
         flex-direction: row-reverse;
+    }
+
+    .about__language__text {
+        display: block;
     }
 }
 

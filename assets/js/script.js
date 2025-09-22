@@ -17,3 +17,16 @@ function changeTheme(){
 }
 
 toggleTheme.addEventListener("click" , changeTheme);
+
+
+// ------------------------------------------------
+
+// Mostra os idiomas na versão mobile
+const language = document.getElementsByClassName('about__language')[0]
+const languageButton = document.querySelector('p.about__language__text')
+
+function languageActive(){
+   languageButton.classList.toggle('ative')
+}
+
+language.addEventListener('click' , languageActive)
