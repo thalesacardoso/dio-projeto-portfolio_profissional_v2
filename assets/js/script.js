@@ -30,3 +30,15 @@ function languageActive(){
 }
 
 language.addEventListener('click' , languageActive)
+
+
+// ------------------------------------------------
+
+// Configura o accordion
+const accordionButton = document.querySelectorAll('.accordion__content')
+
+accordionButton.forEach( element => {
+   element.addEventListener('click', () => {
+      element.classList.toggle('active')
+   })
+})

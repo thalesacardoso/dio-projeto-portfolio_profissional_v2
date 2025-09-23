@@ -285,7 +285,6 @@ main .btn i {
 
 .skills {
     background-color: var(--grey-900);
-    gap: 2rem;
 }
 
 .skills__title {
@@ -381,11 +380,21 @@ button.btn-viewProject {
 /********** ABOUT ***********************************/
 
 .about {
-    gap: 4rem;
-    background-color: #56575A;
+    row-gap: 2rem;
 }
 
-.about, .formation , 
+.about h3 {
+    margin-top: 2rem;
+}
+
+.about__contentbox1 ,
+.about__contentbox2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.about__content, .formation , 
 .experience , .courses {
     display: flex;
     flex-direction: column;
@@ -400,6 +409,7 @@ button.btn-viewProject {
     border-radius: 50%;
     align-self: center;
     justify-self: center;
+    margin-bottom: 2rem;
 }
 
 .about__title {
@@ -442,10 +452,9 @@ button.btn-viewProject {
     color: var(--title-color);
 }
 
-.about__language__text.ative {
+.about__language__text.active {
     display: block;
 }
-
 
 .about button {
     display: flex;
@@ -547,13 +556,20 @@ button.accordion__title {
     display: flex;
     justify-content: space-between;
     font-size: 1rem;
+    padding: .75rem;
+    background-color: var(--bg-color-secondary);
 
 }
 
 .accordion__title h4 {
-    font-size: 1.5rem;
-    font-weight: 200;
+    font-size: 1.25rem;
+    font-weight: 400;
     text-transform: none;
+}
+
+.accordion__title i {
+    color: var(--title-color);
+    font-size: .75rem;
 }
 
 .accordion__text {
@@ -573,15 +589,16 @@ button.accordion__title {
     font-size: 1rem;
 }
 
-.accordion__content.ative button {
+.accordion__content.active button {
     background-color: var(--btn-color);
 }
 
-.accordion__content.ative button i {
+.accordion__content.active button i {
     color: var(--title-color);
+    transform: rotate(180deg);
 }
 
-.accordion__content.ative .accordion__text {
+.accordion__content.active .accordion__text {
     display: block;
 }
 
@@ -591,14 +608,6 @@ button.accordion__title {
 .contact {
     text-align: center;
 }
-/* 
-.contact__title {
-    text-align: center;
-}
-
-.contact__text {
-    text-align: center;
-} */
 
 .contact__list {
     justify-content: center;
@@ -619,7 +628,6 @@ footer {
     display: block;
     text-align: center;
     padding: 2rem 1rem;
-    margin-top: 2rem;
     margin-bottom: 5rem ;
     border-top: 1px solid var(--border-color);
 }
@@ -644,6 +652,10 @@ footer a:hover {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
         border: 1px solid var(--border-color);
+        position: fixed;
+        width: 100%;
+        background-color: var(--bg-color-primary);
+        z-index: 9;
     }
 
     .header__logo.desktop {
@@ -708,6 +720,10 @@ footer a:hover {
 
     .about__language__text {
         display: block;
+    }
+
+    footer {
+        margin: 0;
     }
 }
 
