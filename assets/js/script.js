@@ -26,7 +26,7 @@ const language = document.getElementsByClassName('about__language')[0]
 const languageButton = document.querySelector('p.about__language__text')
 
 function languageActive(){
-   languageButton.classList.toggle('ative')
+   languageButton.classList.toggle('active')
 }
 
 language.addEventListener('click' , languageActive)
@@ -42,3 +42,18 @@ accordionButton.forEach( element => {
       element.classList.toggle('active')
    })
 })
+
+// ------------------------------------------------
+
+// Efeito de menu ativo
+const selectMenu = document.querySelectorAll('.menu__item')
+
+selectMenu.forEach(element => {
+   element.addEventListener('click', () => {
+      selectMenu.forEach( i => {
+         i.classList.remove('active')
+         element.classList.add('active')
+      })
+   })
+})
+

@@ -56,11 +56,13 @@ DATA: 25/08/2025
     --title-color: #0B0B0F;
     --text-color: #28292E;
     --link-color: #28292E;
-    --icon-color: #56575A;
-    --border-color: #C7C8C9;
+    --icon-color: #28292E;
+    --btn-color: #28292E;
+    --btn-border: #28292E;
+    --border-color: #28292E;
 
-    --color-primary: #08f; 
-    --bg-color-primary: #E9E9E9;
+    --color-primary: #0b0b0f; 
+    --bg-color-primary: #f0f0f0;
     --bg-color-secondary: #C7C8C9;
 }
  
@@ -165,6 +167,8 @@ header {
     flex-flow: row;
     justify-content: space-between;
     gap: 1rem;
+    background-color: var(--bg-color-primary);
+    z-index: 99;
 }
 
 .header__logo {
@@ -184,9 +188,10 @@ header {
 nav.menu__mobile {
     position: fixed;
     bottom: 0;
-    border: 1px solid var(--border-color);
+    border-top: 1px solid var(--border-color);
     width: 100%;
     background-color: var(--bg-color-primary);
+    z-index: 99;
 }
 
 nav.menu__desktop {
@@ -222,10 +227,10 @@ nav.menu__desktop {
     text-transform: uppercase;
 }
 
-.menu__link.active .menu__text, 
-.menu__link.active .menu__icon,
-.menu__link:hover .menu__text, 
-.menu__link:hover .menu__icon
+.menu__item.active .menu__text, 
+.menu__item.active .menu__icon,
+.menu__item:hover .menu__text, 
+.menu__item:hover .menu__icon
  {
     color: var(--color-primary);
     font-weight: bold;
@@ -284,11 +289,12 @@ main .btn i {
 /********** SKILLS ***********************************/
 
 .skills {
-    background-color: var(--grey-900);
+    background-color: var(--bg-color-secondary);
 }
 
 .skills__title {
     font-weight: 200;
+    color: var(--title-color);
 }
 
 .skills__list {
@@ -306,8 +312,9 @@ main .btn i {
 }
 
 .skills__item img {
-    width: 2rem;
+    width: 3rem;
     aspect-ratio: 1/1;
+    filter: invert(.5);
 }
 
 
@@ -354,6 +361,10 @@ h2.project__title {
     list-style: disc;
     list-style-position: inside;
     color: var(--text-color);
+}
+
+.project__item img {
+    filter: invert(.5) ;
 }
 
 .project__buttons {
@@ -558,7 +569,6 @@ button.accordion__title {
     font-size: 1rem;
     padding: .75rem;
     background-color: var(--bg-color-secondary);
-
 }
 
 .accordion__title h4 {
@@ -594,8 +604,12 @@ button.accordion__title {
 }
 
 .accordion__content.active button i {
-    color: var(--title-color);
+    color: var(--white);
     transform: rotate(180deg);
+}
+
+.accordion__content.active h4 {
+    color: var(--white);
 }
 
 .accordion__content.active .accordion__text {
@@ -620,6 +634,11 @@ button.accordion__title {
     gap: .5rem;
 }
 
+.contact__btn.btn {
+    text-transform: none;
+    max-width: 350px;
+    align-self: center;
+}
 
 /*****************************************
             ESTILO DO FOOTER
@@ -651,11 +670,15 @@ footer a:hover {
     header {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
-        border: 1px solid var(--border-color);
+        /* border-bottom: 1px solid var(--border-color); */
+        box-shadow: 1px 1px 15px;
         position: fixed;
         width: 100%;
         background-color: var(--bg-color-primary);
-        z-index: 9;
+    }
+
+    h2 {
+        font-size: 3rem;
     }
 
     .header__logo.desktop {
@@ -674,6 +697,11 @@ footer a:hover {
         display: flex;
     }
 
+    .menu__text {
+        font-size: 1rem;
+        text-transform: uppercase;
+    }
+
     .menu__desktop .menu {
         display: flex;
         flex-wrap: nowrap;
@@ -681,6 +709,11 @@ footer a:hover {
 
     main .btn {
         width: 320px;
+    }
+
+    .home {
+        padding: 4rem 1rem;
+        margin-top: 80px;
     }
 
     .skills {
@@ -718,6 +751,27 @@ footer a:hover {
         flex-direction: row-reverse;
     }
 
+    .about__contentbox1 ,
+    .about__contentbox2 {
+        display: grid;
+        grid-template-columns: 4fr 6fr;
+        gap: 4rem;
+    }
+
+    .about__contentbox1 {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about__img {
+        max-width: 480px;
+        justify-self: flex-start;
+    }
+
+    .about__title {
+        text-align: left;
+    }
+
     .about__language__text {
         display: block;
     }
@@ -728,17 +782,53 @@ footer a:hover {
 }
 
 
-
-
-@media (min-width: 1400px) {
+@media (min-width: 992px) {
     header {
         padding: 1rem 6rem;
     }
 
+    h1 {
+        font-size: 5rem;
+    }
+
+    h2 {
+        font-size: 4rem;
+    }
+
+    h3 {
+        font-size: 3rem;
+    }
+
     .home ,
     .skills, 
-    .project {
+    .project,
+    .about,
+    .contact {
         padding: 4rem 6rem;
+    }
+    .skills {
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .skills__title {
+        width: 100%;
+        font-size: 3rem;
+        text-align: center;
+        line-height: 100%;
+        color: var(--title-color);
+    }
+
+    .skills__list{
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about__title {
+        text-align: left;
+        font-size: 5rem;
+        font-weight: 200;
     }
 
 }
